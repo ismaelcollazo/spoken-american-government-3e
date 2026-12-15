@@ -1,0 +1,101 @@
+module,title,print_pages,first_print_page,last_print_page,pages,chunks,words,bytes,duration_s,sha256,file
+frontmatter_preface,Preface,1-6,1,6,6,21,2130,12857133,803.54,25803d34fe14ad8c3737a88a24dbcc681e63d9d9b74c0e23f86cd40c26ed33ef,frontmatter_preface.mp3
+ch01_introduction,Chapter 1 Introduction: American Government And Civic Engagement,7,7,7,1,5,471,2597805,162.34,63b5042c4177327fc62f7fd7908100cac0ca5f1c1a673389afc3553457f7b0f3,ch01_introduction.mp3
+ch01_section_1_1,"Chapter 1, Section 1.1: What is Government?",8-13,8,13,6,43,4582,25195821,1574.71,db664cf9caa9445748588abcb38f48a2d8b18cc068a13277e342b21b4a749f62,ch01_section_1_1.mp3
+ch01_section_1_2,"Chapter 1, Section 1.2: Who Governs? Elitism, Pluralism, and Tradeoffs",14-16,14,16,3,35,3499,21006765,1312.9,a3545f9cf36551c73e13926e7dadb341ca52bbbcf45200ce590c8a8c1c12b84d,ch01_section_1_2.mp3
+ch01_section_1_3,"Chapter 1, Section 1.3: Engagement in a Democracy",17-30,17,30,14,58,5955,36399405,2274.94,f09b5ce16a012d2fc9ae7b550f7afc48ce01212c258e1fd86e0eefb6a195c63b,ch01_section_1_3.mp3
+ch02_introduction,Chapter 2 Introduction: The Constitution And Its Origins,31,31,31,1,4,355,2085933,130.34,5161683c69aa5a78f2f54be93f249f1c68c639dfb7f4b74cbba30de6db59224f,ch02_introduction.mp3
+ch02_section_2_1,"Chapter 2, Section 2.1: The Pre-Revolutionary Period and the Roots of the American Political Tradition",32-36,32,36,5,33,3504,18963117,1185.17,1acb72ef556b5613c57be49045e1557be8506f42e428fb2cb235722b74ace59a,ch02_section_2_1.mp3
+ch02_section_2_2,"Chapter 2, Section 2.2: The Articles of Confederation",37-39,37,39,3,21,2234,12227373,764.18,eae66310a69c08a21c5098d841f61e6a2aee21986e9af772cf542165ac6e3527,ch02_section_2_2.mp3
+ch02_section_2_3,"Chapter 2, Section 2.3: The Development of the Constitution",40-46,40,46,7,47,4964,27790125,1736.86,be8e334ab3dd13cf359f9e7c24850c9d6ee525c48c02fa7aab44f702773b3c9e,ch02_section_2_3.mp3
+ch02_section_2_4,"Chapter 2, Section 2.4: The Ratification of the Constitution",47-52,47,52,6,46,4549,25398189,1587.36,2904e8506bf3a60241cdbead2687f2cd8faa389d50a23889bb1385121d297196,ch02_section_2_4.mp3
+ch02_section_2_5,"Chapter 2, Section 2.5: Constitutional Change",53-64,53,64,12,31,3179,18453933,1153.34,150b18ca59653357cfcd476ec2429046de227e7d9002baf86494886e21f1ee9d,ch02_section_2_5.mp3
+ch03_introduction,Chapter 3 Introduction: American Federalism,65,65,65,1,4,415,2503725,156.46,d6f93f98eb750842068894536c15289091597ee05ac540b3f8def48024ade3f1,ch03_introduction.mp3
+ch03_section_3_1,"Chapter 3, Section 3.1: The Division of Powers",66-74,66,74,9,65,6932,44034861,2752.15,b300f587242020c651f1044267da0a3dd73c6e1b2f681156a5c6e47a6e383504,ch03_section_3_1.mp3
+ch03_section_3_2,"Chapter 3, Section 3.2: The Evolution of American Federalism",75-81,75,81,7,53,5494,32855853,2053.46,25d4c3036b5213daf3ec0d4f547bd06e677f3bd3c60017dc0fd80ac762e23f6b,ch03_section_3_2.mp3
+ch03_section_3_3,"Chapter 3, Section 3.3: Intergovernmental Relationships",82-86,82,86,5,34,3394,22524717,1407.77,463aab6566d514316ca246b48565ec76a390c5a9c7ef0b4e60d3fd7d9cbe194a,ch03_section_3_3.mp3
+ch03_section_3_4,"Chapter 3, Section 3.4: Competitive Federalism Today",87-90,87,90,4,30,3195,19801773,1237.58,45233baaddc52a9de4a135596df3617b700cdad514680f20f3824be3cf91007a,ch03_section_3_4.mp3
+ch03_section_3_5,"Chapter 3, Section 3.5: Advantages and Disadvantages of Federalism",91-100,91,100,10,22,2331,16383789,1023.96,06b34f117e2368a8308415d5ae736b74a82a6fe3bd99fbafbfbbe127ceca27ce,ch03_section_3_5.mp3
+ch04_introduction,Chapter 4 Introduction: Civil Liberties,101,101,101,1,5,436,2567085,160.42,26e1dffb040749b2bef6d565abcebdd1bfcaef85bf2fe62e6a12d101585135a8,ch04_introduction.mp3
+ch04_section_4_1,"Chapter 4, Section 4.1: What Are Civil Liberties?",102-107,102,107,6,47,4683,26343597,1646.45,038c5bfaf8684cbddaf9ca91f19613ce543e79573bfbe7262ab51c1be0acd65b,ch04_section_4_1.mp3
+ch04_section_4_2,"Chapter 4, Section 4.2: Securing Basic Freedoms",108-122,108,122,15,103,10593,61613997,3850.85,264fd7ad4a24e93852537ac896cac5bf2045ac25218d5406bb39476de9a619b1,ch04_section_4_2.mp3
+ch04_section_4_3,"Chapter 4, Section 4.3: The Rights of Suspects",123-129,123,129,7,58,5968,34563501,2160.19,0cce4f9e2347f77081f5d6deaa7d86d5e7119f9092b60fef4c40e3f82a048bc9,ch04_section_4_3.mp3
+ch04_section_4_4,"Chapter 4, Section 4.4: Interpreting the Bill of Rights",130-142,130,142,13,58,5745,33356973,2084.78,39be1e3539c57799d5c3636f098c3578f53751bee7389bb380260b6456c4254a,ch04_section_4_4.mp3
+ch05_introduction,Chapter 5 Introduction: Civil Rights,143,143,143,1,6,609,3457197,216.05,4ed642395c6b57abe41abb033912c693983f554f5fc69bdc9626f831349afd2c,ch05_introduction.mp3
+ch05_section_5_1,"Chapter 5, Section 5.1: What Are Civil Rights and How Do We Identify Them?",144-147,144,147,4,31,3252,18866733,1179.14,4e3a2d3ccca3b5840eda729026764535975cea312ce04ab0f4db693ce1fc20d3,ch05_section_5_1.mp3
+ch05_section_5_2,"Chapter 5, Section 5.2: The African American Struggle for Equality",148-157,148,157,10,80,8118,51409965,3213.1,0eb2fb567c7f5f1d69aace458a2ff6ba34d23557e3c059471bf26d864de7fb00,ch05_section_5_2.mp3
+ch05_section_5_3,"Chapter 5, Section 5.3: The Fight for Women’s Rights",158-163,158,163,6,45,4743,30258861,1891.15,2799427552f3eb6935a8c70833104459576b9647dda653ce0b0505239f434c99,ch05_section_5_3.mp3
+ch05_section_5_4,"Chapter 5, Section 5.4: Civil Rights for Indigenous Groups: Native Americans, Alaskans, and Hawaiians",164-168,164,168,5,44,4466,30761901,1922.59,ba44a4917bf830f97960cfb62953185ce5967271b8819e15983df448ce3ca547,ch05_section_5_4.mp3
+ch05_section_5_5,"Chapter 5, Section 5.5: Equal Protection for Other Groups",169-184,169,184,16,80,8353,53894829,3368.4,ebab5aee230d4441328e325253dec7a70233b87a12da58b205036d5d1e9d9ed8,ch05_section_5_5.mp3
+ch06_introduction,Chapter 6 Introduction: The Politics Of Public Opinion,185,185,185,1,5,513,3126189,195.36,2b6e5ac96b2fb9c3a351b0c97a8cce27290a3d581503f8d553cea74787358617,ch06_introduction.mp3
+ch06_section_6_1,"Chapter 6, Section 6.1: The Nature of Public Opinion",186-193,186,193,8,72,7600,47630637,2976.89,1a643b69f6843ae5320ade7a3178c9860ab428c67d472e779da1020f6b7c89aa,ch06_section_6_1.mp3
+ch06_section_6_2,"Chapter 6, Section 6.2: How Is Public Opinion Measured?",194-201,194,201,8,54,5715,33246765,2077.9,c7c7f916a99a3189ab28ec245406dadf76a84c346f9127e00997e8e3ec032e24,ch06_section_6_2.mp3
+ch06_section_6_3,"Chapter 6, Section 6.3: What Does the Public Think?",202-210,202,210,9,81,8306,57735981,3608.47,872d56aa6be541acbeb1cb0fe7778dd69cc6b952e24883a53fd98077c8da2896,ch06_section_6_3.mp3
+ch06_section_6_4,"Chapter 6, Section 6.4: The Effects of Public Opinion",211-222,211,222,12,51,5506,34433709,2152.08,c21ef4a6756236b5d706ff46606a0701623b125663ce77b61e938f99a7335589,ch06_section_6_4.mp3
+ch07_introduction,Chapter 7 Introduction: Voting And Elections,223,223,223,1,5,467,2876973,179.78,062a348412810ab400256e9524cf2f2c71aa09597fccb87f331552a22207cbf5,ch07_introduction.mp3
+ch07_section_7_1,"Chapter 7, Section 7.1: Voter Registration",224-227,224,227,4,37,3892,23986221,1499.11,1479ba62147695fe86a56dd9351b38a83f5319eb4df4c662fe1a5e955f26880f,ch07_section_7_1.mp3
+ch07_section_7_2,"Chapter 7, Section 7.2: Voter Turnout",228-235,228,235,8,70,7172,49725357,3107.81,917346bf8e1b199c7c68d8c6e5aa08b35c5c62d9040f8e0447228ff88c953400,ch07_section_7_2.mp3
+ch07_section_7_3,"Chapter 7, Section 7.3: Elections",236-246,236,246,11,91,9283,58976685,3686.02,a0ee3f6b4f53d5d6c977aac745a72e3717b67789183ade3e9e79e912e028713b,ch07_section_7_3.mp3
+ch07_section_7_4,"Chapter 7, Section 7.4: Campaigns and Voting",247-253,247,253,7,49,5146,31304877,1956.53,274bc5f256e49e5475c213e794e783c07ccc5fd4cf793215f04e485a53856dae,ch07_section_7_4.mp3
+ch07_section_7_5,"Chapter 7, Section 7.5: Direct Democracy",254-264,254,264,11,33,3425,20709549,1294.32,77e108a8fb3df9640f2e4f5935c021a3775aa351efcf130289dcd18735f18e70,ch07_section_7_5.mp3
+ch08_introduction,Chapter 8 Introduction: The Media,265,265,265,1,5,441,2521389,157.56,29982a65b8432393e3808ffb8600004082cf74e70103df5330b0b517badaf60e,ch08_introduction.mp3
+ch08_section_8_1,"Chapter 8, Section 8.1: What Is the Media?",266-271,266,271,6,50,5292,31433901,1964.59,9f5bd6da1dee317b623161363eec710d621a1a35564b5d190818c243543c5941,ch08_section_8_1.mp3
+ch08_section_8_2,"Chapter 8, Section 8.2: The Evolution of the Media",272-280,272,280,9,64,6662,41324973,2582.78,bbc6c708f71d3dc3b33cfcdafd658a6ed271a81ca89359f2f1d09ba833b44337,ch08_section_8_2.mp3
+ch08_section_8_3,"Chapter 8, Section 8.3: Regulating the Media",281-289,281,289,9,62,6336,39352365,2459.5,c626bebcde8ffdf890ed9fe30197275c028d88366db113695e865f265f229745,ch08_section_8_3.mp3
+ch08_section_8_4,"Chapter 8, Section 8.4: The Impact of the Media",290-302,290,302,13,62,6362,39106221,2444.11,4b27531396b6a0672688c189a0ee66819aa2a8e70215522a5bf303ba178a164d,ch08_section_8_4.mp3
+ch09_introduction,Chapter 9 Introduction: Political Parties,303,303,303,1,5,465,2504493,156.5,fc6fc6ade128ec6d549390f13d7009e1b58806ac6d01c11cdf495fbb4b718964,ch09_introduction.mp3
+ch09_section_9_1,"Chapter 9, Section 9.1: What Are Parties and How Did They Form?",304-309,304,309,6,46,4712,27939117,1746.17,34bbf33e8306cf898d7a4e8ddb9252ed1f13e484aa5d931e4eb8b44a6fec6a4f,ch09_section_9_1.mp3
+ch09_section_9_2,"Chapter 9, Section 9.2: The Two-Party System",310-316,310,316,7,52,5243,31361709,1960.08,7ecb67bbf3013c8f14a34fae72c8c33d4df618bb4b67b1ef4d0c6f1dcdb8314a,ch09_section_9_2.mp3
+ch09_section_9_3,"Chapter 9, Section 9.3: The Shape of Modern Political Parties",317-324,317,324,8,59,6041,36128685,2258.02,4981ccf145ecea9e32ab8c43cf4b70e171e4190fa4d9571f2e46c18ea31e304b,ch09_section_9_3.mp3
+ch09_section_9_4,"Chapter 9, Section 9.4: Divided Government and Partisan Polarization",325-338,325,338,14,68,7148,43937325,2746.06,a0a955b85043599fff65ebf35a747237829744e1721801560237f2b4c142d9b3,ch09_section_9_4.mp3
+ch10_introduction,Chapter 10 Introduction: Interest Groups And Lobbying,339,339,339,1,5,529,2944941,184.03,958af7a66c6ae32426e6c6cdfe0ea0c361049543cb1759156bfe5423de375442,ch10_introduction.mp3
+ch10_section_10_1,"Chapter 10, Section 10.1: Interest Groups Defined",340-345,340,345,6,45,4447,26332077,1645.73,3cb535f7724dbd61740d9bbd74828c12e6b3081bfab33d66b49f8ea28a92498c,ch10_section_10_1.mp3
+ch10_section_10_2,"Chapter 10, Section 10.2: Collective Action and Interest Group Formation",346-349,346,349,4,35,3422,21144237,1321.49,3099ea8c7a98266c86d36988f148ba9e6bacc5b50723880463d4b809d3aefb96,ch10_section_10_2.mp3
+ch10_section_10_3,"Chapter 10, Section 10.3: Interest Groups as Political Participation",350-358,350,358,9,64,6760,44651565,2790.7,35f23984d1c8907bc88317f12828654f99092a4a6ab4fdfcb2985d9d0741e0c9,ch10_section_10_3.mp3
+ch10_section_10_4,"Chapter 10, Section 10.4: Pathways of Interest Group Influence",359-362,359,362,4,29,2912,19604397,1225.25,4296bbe13317c95e345d06e7af5a3b60e818be87fe6f9d303bf380ce9ce0a9d6,ch10_section_10_4.mp3
+ch10_section_10_5,"Chapter 10, Section 10.5: Free Speech and the Regulation of Interest Groups",363-372,363,372,10,31,3307,21014061,1313.35,ad55b510595555fb16d7507ca16f9f29d5ec801a7f8fd249b73b2ac795987663,ch10_section_10_5.mp3
+ch11_introduction,Chapter 11 Introduction: Congress,373,373,373,1,4,385,2176557,136.01,b8f91a4cf0e36ba3ecd8ebd0bfdf0807c20026379e1d2ea32e2891679fd15666,ch11_introduction.mp3
+ch11_section_11_1,"Chapter 11, Section 11.1: The Institutional Design of Congress",374-381,374,381,8,58,6021,34969773,2185.58,b324f8b531260f3033d2986aee74c821a25e63a10e1c71088a140f0253b12910,ch11_section_11_1.mp3
+ch11_section_11_2,"Chapter 11, Section 11.2: Congressional Elections",382-388,382,388,7,49,5132,33008685,2063.02,dd73a2de754e41019768f8145a8196cbfac34376653d29cb90c98446b20cb9b8,ch11_section_11_2.mp3
+ch11_section_11_3,"Chapter 11, Section 11.3: Congressional Representation",389-395,389,395,7,50,5185,32327469,2020.44,1e5e38bea289d43c610165089ecb8bbb6a9078800a4bcd1f8ef39e78128cfd4e,ch11_section_11_3.mp3
+ch11_section_11_4,"Chapter 11, Section 11.4: House and Senate Organizations",396-400,396,400,5,32,3370,18083757,1130.21,a9819fc251acf181f9a0b32574bcc9f56e5e5c4d328ebee6663c728c16a2a1a8,ch11_section_11_4.mp3
+ch11_section_11_5,"Chapter 11, Section 11.5: The Legislative Process",401-410,401,410,10,31,3332,18088365,1130.5,102ff79dd8384ecca8db06542f73d69f3a2d94eff036ed10059502e089dfcb03,ch11_section_11_5.mp3
+ch12_introduction,Chapter 12 Introduction: The Presidency,411,411,411,1,6,539,3026349,189.12,6817758b34b43744278b9e04272e971986804bfad2e6d5493514c6cb0472bdcc,ch12_introduction.mp3
+ch12_section_12_1,"Chapter 12, Section 12.1: The Design and Evolution of the Presidency",412-418,412,418,7,53,5289,31146285,1946.62,5d2aa38fffa62f1673f03243ef92981fd54402948cbe5c76f17ab1ccd8d97480,ch12_section_12_1.mp3
+ch12_section_12_2,"Chapter 12, Section 12.2: The Presidential Election Process",419-422,419,422,4,35,3678,21187629,1324.2,e7a5470298bc0254d4d9b45207ce3a0fa270a36060f57109f5f1f74539b96c1b,ch12_section_12_2.mp3
+ch12_section_12_3,"Chapter 12, Section 12.3: Organizing to Govern",423-428,423,428,6,43,4483,26610861,1663.15,84df66470c3ecb103f7ff8c5c66c99b0bfa9c29f7a56fc568c3acaebca573581,ch12_section_12_3.mp3
+ch12_section_12_4,"Chapter 12, Section 12.4: The Public Presidency",429-433,429,433,5,30,3063,17596461,1099.75,40ce66dd04bbd3e79f0afaae6e89cb7ab867ee1b30a5a28e478d5c8b08f9f9fb,ch12_section_12_4.mp3
+ch12_section_12_5,"Chapter 12, Section 12.5: Presidential Governance: Direct Presidential Action",434-446,434,446,13,54,5655,33524781,2095.27,0352ad2580b2333a06e2d1e8b42e732c64cef3c95b021678fd79278888a131a3,ch12_section_12_5.mp3
+ch13_introduction,Chapter 13 Introduction: The Courts,447,447,447,1,5,517,2845485,177.82,f3297b98e23316e1ea08cc915b68aca145ff0b318bdaba9b1d407eb8c61b3d0f,ch13_introduction.mp3
+ch13_section_13_1,"Chapter 13, Section 13.1: Guardians of the Constitution and Individual Rights",448-453,448,453,6,48,4961,28019373,1751.18,414ac528fbdf8c374ac55e63d7aa1903eb8d2384e05b5010aa2a2e70df107460,ch13_section_13_1.mp3
+ch13_section_13_2,"Chapter 13, Section 13.2: The Dual Court System",454-458,454,458,5,38,3950,21745581,1359.07,4945b64faf08952e749c90d69b413eba0431ee62dd4f243ffc39db41b292968f,ch13_section_13_2.mp3
+ch13_section_13_3,"Chapter 13, Section 13.3: The Federal Court System",459-463,459,463,5,36,3763,22690221,1418.11,a481ead63346568cfaa0e18736f64dd9b0e46a54652f335ecfa191a3563c48b7,ch13_section_13_3.mp3
+ch13_section_13_4,"Chapter 13, Section 13.4: The Supreme Court",464-467,464,467,4,37,3858,22908333,1431.74,a9298276b5f5daba7229175a0c5981908d010dc4e177cf297bd141a2ebdae4e3,ch13_section_13_4.mp3
+ch13_section_13_5,"Chapter 13, Section 13.5: Judicial Decision-Making and Implementation by the Supreme Court",468-480,468,480,13,36,3854,21571245,1348.18,9ea294a46fd4e864a70c46d503e53e3d5cce4b39833b80ba70e426b483ff3044,ch13_section_13_5.mp3
+ch14_introduction,Chapter 14 Introduction: State And Local Government,481,481,481,1,4,400,2214189,138.36,4a9fa41e36cf14f6a8d58dd0c67ae06daf29570b5b2a04b6e0bddf55e201b074,ch14_introduction.mp3
+ch14_section_14_1,"Chapter 14, Section 14.1: State Power and Delegation",482-488,482,488,7,50,5010,32268717,2016.77,55691c2d60ae0825fa7e913cde6a0f7db089b6e1795cfa552e5f3b413da7cf94,ch14_section_14_1.mp3
+ch14_section_14_2,"Chapter 14, Section 14.2: State Political Culture",489-493,489,493,5,34,3374,21212973,1325.78,49caca48bd891b4fb28a633f02af4aaee65dfa1db8c395e6a7e05bc75f7f0ab3,ch14_section_14_2.mp3
+ch14_section_14_3,"Chapter 14, Section 14.3: Governors and State Legislatures",494-504,494,504,11,81,8070,53557293,3347.3,4c6e7fb7c7b8f9911dc3a2535533f3a8046ca351f2a155e2527fd4c1f6e00f36,ch14_section_14_3.mp3
+ch14_section_14_4,"Chapter 14, Section 14.4: State Legislative Term Limits",505-506,505,506,2,25,2486,14006061,875.35,a9960265bea145941f357e1958b06afe61becdfa235f0f8233a9554167b3ef73,ch14_section_14_4.mp3
+ch14_section_14_5,"Chapter 14, Section 14.5: County and City Government",507-514,507,514,8,19,1772,11619885,726.22,8685e6d0e831ebf30f3fcd07f482cad727bdcd9b9c66f575dd9dade0fed0b037,ch14_section_14_5.mp3
+ch15_introduction,Chapter 15 Introduction: The Bureaucracy,515,515,515,1,4,407,2277933,142.34,31eeafd3ffe38eca0c3257efbee656abbd60a1e67be0731cbf2ad70c7030daaa,ch15_introduction.mp3
+ch15_section_15_1,"Chapter 15, Section 15.1: Bureaucracy and the Evolution of Public Administration",516-520,516,520,5,41,4268,26326317,1645.37,0a85ee84b7720950ae2184e812a4cdf8460f55b6c9d880cf9f56d75e62505f9e,ch15_section_15_1.mp3
+ch15_section_15_2,"Chapter 15, Section 15.2: Toward a Merit-Based Civil Service",521-524,521,524,4,29,3060,19770285,1235.62,d5f17f11f7a23cddda1621293ffd172582e3c7175d91f7ec2da71310bf14e523,ch15_section_15_2.mp3
+ch15_section_15_3,"Chapter 15, Section 15.3: Understanding Bureaucracies and their Types",525-532,525,532,8,38,3950,24292653,1518.26,c07fd7f08d8c9ee0ed4837529e4e51390a3dc3842865cc490b7bdf5147c99107,ch15_section_15_3.mp3
+ch15_section_15_4,"Chapter 15, Section 15.4: Controlling the Bureaucracy",533-544,533,544,12,45,4699,29493933,1843.34,840473d1272a7bf766ee7059db36466f354f86f6a1173a32437012d5fc61e98f,ch15_section_15_4.mp3
+ch16_introduction,Chapter 16 Introduction: Domestic Policy,545,545,545,1,6,544,3073965,192.1,edc24d8216c094689b21b09196db88f22add3bbf9e82aeeb79827a50c5411c02,ch16_introduction.mp3
+ch16_section_16_1,"Chapter 16, Section 16.1: What Is Public Policy?",546-548,546,548,3,25,2543,14688045,917.98,5de917ae6c42ffb65b40978fc4ae17dd9fda88c0371998fb0be0b91a0b755f6e,ch16_section_16_1.mp3
+ch16_section_16_2,"Chapter 16, Section 16.2: Categorizing Public Policy",549-554,549,554,6,41,4153,23301165,1456.3,76793d32e50ad5a7f7474a235bbe36d456ddd452d9771abe934286bedab81c5b,ch16_section_16_2.mp3
+ch16_section_16_3,"Chapter 16, Section 16.3: Policy Arenas",555-558,555,558,4,32,3210,20275245,1267.18,57bbb58542279a05835217b3701e4095391d8db423f26b9e06ac661069ee4022,ch16_section_16_3.mp3
+ch16_section_16_4,"Chapter 16, Section 16.4: Policymakers",559-563,559,563,5,38,3828,22825005,1426.54,45c235f75d1f922a9514a210d2ed0a5a6ed8c9cc4dbc116480f6f2cdb0873db3,ch16_section_16_4.mp3
+ch16_section_16_5,"Chapter 16, Section 16.5: Budgeting and Tax Policy",564-576,564,576,13,52,5467,33946029,2121.6,3ba197a393fa02bbd18285154a95698e2e489317cc6644504a9823f8e4bb912f,ch16_section_16_5.mp3
+ch17_introduction,Chapter 17 Introduction: Foreign Policy,577,577,577,1,4,422,2404653,150.26,c0c5d0510f0eac9e6d52960ad64553c94d7c890260a8b2956f73a9602e4bfbc8,ch17_introduction.mp3
+ch17_section_17_1,"Chapter 17, Section 17.1: Defining Foreign Policy",578-584,578,584,7,58,5989,34320813,2145.02,e64f9498f08785d8e574f4a9bbe1493116b68e444b9e3fe9685b2572b5ef8c4e,ch17_section_17_1.mp3
+ch17_section_17_2,"Chapter 17, Section 17.2: Foreign Policy Instruments",585-590,585,590,6,39,4026,22345773,1396.58,6905efc17f9ef2ed57e9294d56c6b045447eec6fbe50cb5c50efc54cdbba8d84,ch17_section_17_2.mp3
+ch17_section_17_3,"Chapter 17, Section 17.3: Institutional Relations in Foreign Policy",591-596,591,596,6,40,4324,24612141,1538.23,daadb1dbc4547b13ebc5b63c8bb2eaf81c4857a418b08738aac2cd2cc9701b2a,ch17_section_17_3.mp3
+ch17_section_17_4,"Chapter 17, Section 17.4: Approaches to Foreign Policy",597-606,597,606,10,35,3689,20885421,1305.31,a4f67b8cbe08844620ef8210c46773c2c8a508b21862f944d2be2730362fd47e,ch17_section_17_4.mp3
+backmatter_appendix_A,Appendix A: Declaration of Independence,607-612,607,612,6,15,1514,8108973,506.78,a62076a7f52507e6f82ea420871353af712c701843ebee7a6fcbbbf3be2d86fa,backmatter_appendix_A.mp3
+backmatter_appendix_B,Appendix B: The Constitution of the United States,613-628,613,628,16,82,7928,39553965,2472.1,8f96e85cd6cd07024692603420211bb3f761be192bf88a98572dc06e70dca5a8,backmatter_appendix_B.mp3
+backmatter_appendix_C,Appendix C: Federalist Papers #10 and #51,629-636,629,636,8,52,5014,25623981,1601.47,0fe9d1bd7f9d8415f65ed8ec2cdd95f8ab341580d0280218b1dfb59d72325aca,backmatter_appendix_C.mp3
+backmatter_appendix_D,Appendix D: Electoral College Map,637-638,637,638,2,6,503,2916141,182.23,3b3bfcda8939a4fd54d8ae350159d805303df41c7f44bd69a133edbe97a4cec3,backmatter_appendix_D.mp3
+backmatter_appendix_E,Appendix E: Selected Supreme Court Cases,639-644,639,644,6,27,2872,17364141,1085.23,20705c79e695838c78104c25cd7c0636686924f84f0e9d0dad2423ba8d19b373,backmatter_appendix_E.mp3

@@ -5,7 +5,7 @@ This is a spoken edition of American Government 3e, the OpenStax textbook by Ric
 ## What is included
 
 - Print pages 1 to 644, spoken in 100 modules, in book order.
-- 42.2 hours of audio in all.
+- 41.9 hours of audio in all.
 - The full text of the spoken edition, in American_Government_3e_ACCESSIBLE.txt.
 - A list of every module, its print pages, and its length, in FINAL_MANIFEST.csv.
 
